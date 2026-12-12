@@ -43,7 +43,8 @@ The STM32 generates a sine sweep with its DAC, samples voltage and current simul
 
 | | |
 |---|---|
-| ![Prototype](docs/media/images/prototype.jpeg) <br> *Breadboard prototype* | ![TFT result screen](docs/media/images/tft-result.jpeg) <br> *TFT result screen* |
+| ![Prototype](docs/media/images/prototype.jpeg) <br> *Breadboard prototype* | ![Prototype](docs/media/images/prototype1.jpeg) <br> *Breadboard prototype* |
+| ![TFT result screen](docs/media/images/tft-result.jpeg) <br> *TFT result screen* |
 
 ### Videos
 
