@@ -483,11 +483,6 @@ The synopsis was written before the build. Where they differ, **this README, the
 * Excitation is hardware-limited to ≤ 10 µA peak with no DC component.
 * Power from USB only. Do not use the instrument on people or animals; it is a research and educational prototype.
 
-## Team and acknowledgements
-
-* Purujith Kadekar
-* Tejas
-* Guide: Jayanth C, Assistant Professor, Dept. of E&TE, DSCE Bengaluru
 
 Built with STM32duino, OPA2365 (TI) and the Cole–Cole impedance model.
 
