@@ -2,9 +2,9 @@
 
 > **Working title: rename as needed.** A low-cost, USB-powered, handheld four-electrode (tetrapolar) bio-impedance spectroscope built on an STM32 Nucleo-F446RE, for non-destructive screening of plant tissue rot (demo: banana peel freshness).
 
-![status](https://img.shields.io/badge/status-MVP-yellow) ![board](https://img.shields.io/badge/board-NUCLEO--F446RE-blue) ![framework](https://img.shields.io/badge/framework-Arduino%20%2F%20STM32duino-teal) ![license](https://img.shields.io/badge/license-MIT-green)
+**Designed and built by Purujith Kadekar.**
 
-Community Project (1BCP308), Dept. of Electronics & Telecommunication Engineering, Dayananda Sagar College of Engineering, Bengaluru (VTU), 2026-27.
+![status](https://img.shields.io/badge/status-MVP-yellow) ![board](https://img.shields.io/badge/board-NUCLEO--F446RE-blue) ![framework](https://img.shields.io/badge/framework-Arduino%20%2F%20STM32duino-teal) ![license](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
@@ -23,7 +23,7 @@ Community Project (1BCP308), Dept. of Electronics & Telecommunication Engineerin
 11. [Docs and papers](#docs-and-papers)
 12. [Known differences between the synopsis and the built hardware](#known-differences-between-the-synopsis-and-the-built-hardware)
 13. [Safety](#safety)
-14. [Team and acknowledgements](#team-and-acknowledgements)
+14. [Author](#author)
 15. [License](#license)
 
 ---
@@ -483,8 +483,11 @@ The synopsis was written before the build. Where they differ, **this README, the
 * Excitation is hardware-limited to ≤ 10 µA peak with no DC component.
 * Power from USB only. Do not use the instrument on people or animals; it is a research and educational prototype.
 
-
 Built with STM32duino, OPA2365 (TI) and the Cole–Cole impedance model.
+
+## Author
+
+**Purujith Kadekar**: the sole author of this project. The hardware design, firmware and documentation are my own work.
 
 ## License
 
