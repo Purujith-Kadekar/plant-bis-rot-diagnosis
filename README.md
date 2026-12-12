@@ -39,20 +39,15 @@ The STM32 generates a sine sweep with its DAC, samples voltage and current simul
 
 ## Media
 
-> Add your files to `docs/media/images/` and `docs/media/videos/`, then update the names below.
-
 ### Images
 
 | | |
 |---|---|
-| ![Prototype](docs/media/images/prototype.jpg) <br> *Breadboard prototype* | ![TFT result screen](docs/media/images/tft-result.jpg) <br> *TFT result screen* |
-| ![Needle holder](docs/media/images/needles.jpg) <br> *Four-needle holder* | ![Scan graph](docs/media/images/scan-graph.png) <br> *Impedance spectrum* |
+| ![Prototype](docs/media/images/prototype.jpeg) <br> *Breadboard prototype* | ![TFT result screen](docs/media/images/tft-result.jpeg) <br> *TFT result screen* |
 
 ### Videos
 
-* [Demo video: banana peel scan](docs/media/videos/demo.mp4)
 * [Build walkthrough](docs/media/videos/build.mp4)
-* YouTube: `https://youtu.be/XXXXXXXX` *(replace)*
 
 ## Key specs
 
